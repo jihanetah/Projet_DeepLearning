@@ -1,0 +1,19 @@
+Question de synthèse – Partie I
+Dataset réel : Breast Cancer Wisconsin (30 features, classification binaire)
+
+Résultats expérimentaux :
+- Meilleure initialisation : xavier (val_acc=0.9882)
+- Test accuracy : 0.9651
+- F1-score : 0.9652
+
+Analyse :
+Un MLP bien paramétré (normalisation StandardScaler, initialisation Xavier, dropout)
+constitue une solution pertinente pour la classification tabulaire sur ce dataset réel,
+car les features sont numériques, de dimension modérée (30) et relativement
+séparables linéairement/non-linéairement dans l'espace des caractéristiques.
+
+Limites observées :
+- Pas d'exploitation explicite de la structure spatiale ou temporelle des données.
+- Sensibilité à l'initialisation (comparaison xavier/constant/gaussian).
+- Risque de sur-apprentissage sans régularisation sur des jeux plus bruités.
+- Moins interprétable qu'un modèle linéaire ou un arbre de décision.

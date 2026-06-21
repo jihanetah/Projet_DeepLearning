@@ -1,0 +1,3 @@
+Model,Validation Accuracy
+MLP,0.8654
+CNN LeNet,0.8881

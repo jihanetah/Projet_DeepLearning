@@ -1,0 +1,10 @@
+          Model Model Key  ...  Parameters  Status
+0   mlp_fashion       MLP  ...      235146   ready
+1   cnn_fashion       CNN  ...      207194   ready
+2   rnn_fashion       RNN  ...       21514   ready
+3  lstm_fashion      LSTM  ...       82186   ready
+4   gru_fashion       GRU  ...       61962   ready
+
+[5 rows x 6 columns]
+
+Meilleur modèle : cnn_fashion

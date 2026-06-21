@@ -1,0 +1,9 @@
+=== MLP init=constant ===
+Paramètres (named_parameters):
+  fc1.weight: shape=(64, 30), mean=0.010000
+  fc1.bias: shape=(64,), mean=0.000000
+  fc2.weight: shape=(32, 64), mean=0.010000
+  fc2.bias: shape=(32,), mean=0.000000
+  fc3.weight: shape=(2, 32), mean=0.010000
+  fc3.bias: shape=(2,), mean=0.000000
+Nombre de clés dans state_dict: 6

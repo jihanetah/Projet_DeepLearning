@@ -1,0 +1,6 @@
+Model,Model Key,Validation Accuracy,Test Accuracy,Parameters,Status
+mlp_fashion,MLP,0.8628,0.8531,235146,ready
+cnn_fashion,CNN,0.8971,0.8905,207194,ready
+rnn_fashion,RNN,0.7846,0.7775,21514,ready
+lstm_fashion,LSTM,0.8561,0.8515,82186,ready
+gru_fashion,GRU,0.8755,0.8681,61962,ready

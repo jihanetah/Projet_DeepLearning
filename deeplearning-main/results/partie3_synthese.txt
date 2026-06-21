@@ -1,0 +1,26 @@
+Question de synthèse – Partie III
+Corpus réel simplifié : 30 paires anglais-français (traduction Seq2Seq)
+
+Résultats :
+Model            LSTM
+Final Loss     0.0186
+Perplexity       1.02
+BLEU Greedy    0.0667
+BLEU Beam      0.0811
+
+Analyse :
+Les architectures récurrentes modélisent une séquence via la factorisation probabiliste
+P(y|x) = prod P(y_t | y_<t, x). Le RNN simple souffre du gradient qui disparaît sur
+les longues séquences ; LSTM et GRU introduisent des portes pour mieux mémoriser le contexte.
+
+Observations expérimentales :
+- LSTM/GRU sont plus stables que le RNN simple (perplexité plus basse).
+- Le gradient clipping stabilise l'entraînement (comparer partie3_gradient_clipping.csv).
+- Le beam search améliore souvent le BLEU par rapport au décodage glouton.
+- Le schéma encodeur-décodeur est nécessaire pour la traduction car il sépare
+  l'encodage de la source et la génération de la cible.
+
+Limites :
+- Corpus très petit (30 phrases) : métriques indicatives, pas définitives.
+- Tokenisation mot-à-mot sans sous-mots (BPE).
+- Pas de attention mechanism (Transformer).

@@ -1,0 +1,26 @@
+=== Comparaison manuel vs PyTorch ===
+Taille sortie conv (calcul): 3
+Taille sortie après max-pool (calcul): 1
+
+Corrélation croisée manuelle:
+[[0. 0. 0.]
+ [0. 0. 0.]
+ [0. 0. 0.]]
+
+Corrélation croisée PyTorch:
+[[0. 0. 0.]
+ [0. 0. 0.]
+ [0. 0. 0.]]
+
+Différence max conv: 0.000000
+
+Max-pool manuel:
+[[0.]]
+
+Max-pool PyTorch:
+0.0
+
+Différence max pool: 0.000000
+
+Average-pool manuel:
+[[0.]]
